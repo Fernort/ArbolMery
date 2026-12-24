@@ -5,8 +5,8 @@
     titulo: 'Feliz Navidad Juli',
     para: 'Para ti:',
     parrafos: [
-      'Este año quise decirte unas palabras con cariño, como estas figuras de papel.',
-      'Gracias por estar, por las risas, por los días buenos y por acompañarme en los no tan buenos. El conocerte es una de las mejores cosas que me ha pasado.',
+      'Este año quise decirte unas palabras con cariño, con estas figuras de papel.',
+      'Gracias por estar, por las risas, por los días buenos y por acompañarme en los no tan buenos. El conocerte es una de las mejores cosas que me han pasado.',
       'Que esta Navidad te llene de luz, de abrazos y de momentos bonitos, y que el año nuevo nos traiga muchas risas más.'
     ],
     firma: 'Con cariño Leonardo'
