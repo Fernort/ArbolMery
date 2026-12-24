@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f1b3d">
+<title>Navidad de papel</title>
+<meta name="claude:search" content="Escena navideña en 3D con estilo origami: un árbol de papel plegado que se gira arrastrando, un hámster con gorro de Santa y un regalo que al tocarlo se abre y deja salir una carta que se despliega. Nieve de papel, casita iluminada y luces que parpadean.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Mountains+of+Christmas:wght@700&family=Nunito:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="scene"></canvas>
+
+    <header class="top">
+      <h1>Feliz Navidad</h1>
+    </header>
+    <p class="hint" id="hint">Arrastra para girar el árbol · Toca el regalo</p>
+    <div class="loader" id="loader"><span></span></div>
+
+    <section class="letter-wrap" id="letterWrap" aria-hidden="true">
+      <div class="letter" id="letter" role="dialog" aria-label="Carta de Navidad">
+        <div class="panel p1"><div class="face front"><div class="content"></div></div><div class="face back"></div></div>
+        <div class="panel p2"><div class="face front"><div class="content"></div></div></div>
+        <div class="panel p3"><div class="face front"><div class="content"></div></div><div class="face back"></div></div>
+      </div>
+      <div class="actions">
+        <button id="closeLetter" type="button">Guardar la carta</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/escena.js"></script>
+</body>
+</html>
