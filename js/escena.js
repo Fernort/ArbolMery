@@ -2,14 +2,14 @@
   'use strict';
 
   const CARTA = {
-    titulo: 'Feliz Navidad',
+    titulo: 'Feliz Navidad Juli',
     para: 'Para ti:',
     parrafos: [
-      'Este año quise regalarte algo hecho con calma: unas palabras dobladas con cariño, como estas figuras de papel.',
-      'Gracias por estar, por las risas, por los días buenos y por acompañarme en los no tan buenos. Eres uno de mis mejores regalos.',
-      'Que esta Navidad te llene de luz, de abrazos y de momentos bonitos, y que el año nuevo nos traiga muchas aventuras más.'
+      'Este año quise decirte unas palabras con cariño, como estas figuras de papel.',
+      'Gracias por estar, por las risas, por los días buenos y por acompañarme en los no tan buenos. El conocerte es una de las mejores cosas que me ha pasado.',
+      'Que esta Navidad te llene de luz, de abrazos y de momentos bonitos, y que el año nuevo nos traiga muchas risas más.'
     ],
-    firma: 'Con todo mi cariño ♥'
+    firma: 'Con cariño Leonardo'
   };
 
   const canvas = document.getElementById('scene');
